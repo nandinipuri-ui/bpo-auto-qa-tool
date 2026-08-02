@@ -5,7 +5,7 @@ import json
 import streamlit.components.v1 as components
 
 # Page Configuration
-st.set_page_config(page_title="BPO Auto-QA Operations Dashboard", layout="wide", page_icon="🎙️")
+st.set_page_config(page_title=" Auto-QA Operations Dashboard", layout="wide", page_icon="🎙️")
 
 # Hide Streamlit default headers & code menus for clean look
 st.markdown("""
