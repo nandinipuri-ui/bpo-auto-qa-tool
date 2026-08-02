@@ -33,7 +33,7 @@ if uploaded_file is not None:
         f.write(uploaded_file.getbuffer())
 
     with st.spinner("Transcribing call audio & calculating 30 quality parameters..."):
-        result = stt_model.transcribe(temp_path)
+        result = stt_model.transcribe(temp_path, fp16=False)
         transcribed_text = result["text"]
 
     if os.path.exists(temp_path):
